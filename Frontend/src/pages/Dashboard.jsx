@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import API from "../api/axios";
-import EmailCard from "../components/Emailcard";
+import EmailCard from "../components/EmailCard";
 import "./Dashboard.css";
 
 const Dashboard = () => {
