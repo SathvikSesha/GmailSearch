@@ -8,7 +8,7 @@ const Login = () => {
   }, []);
 
   const handleLogin = async () => {
-    const res = await fetch("http://localhost:9191/auth/google");
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/auth/google`);
     const data = await res.json();
     window.location.href = data.url;
   };
